@@ -265,6 +265,13 @@ tr:hover td{background:var(--surface-soft)}
 <!-- ============================================================ -->
 <h2 id="multicliente">Si trabajas con clientes</h2>
 <p>Cada cliente tuyo tiene su propio espacio: su voz, su contexto, sus proyectos — <strong>separados por diseño</strong>. Entras en la carpeta del cliente y el sistema escribe con LA VOZ de ese cliente, no con la tuya. Nada se mezcla. Hay plantillas preparadas para agencias, consultores, formadores, freelance.</p>
+<p><strong>Regla simple:</strong> la <strong>raíz del sistema eres tú</strong>; la carpeta <span class="kbd">clients/</span> es para <strong>tus clientes reales</strong>. Si eres speaker, formador o consultor, tu marca personal, tus contenidos, tus cursos, tus propuestas y tu estrategia viven en la raíz. Solo creas un cliente dentro de <span class="kbd">clients/</span> cuando trabajas para otra empresa o cuenta con contexto propio.</p>
+<div class="table-wrap"><table>
+<tr><th>Si trabajas para…</th><th>Dónde entras</th><th>Qué contexto usa</th></tr>
+<tr><td>Tu propia marca</td><td><span class="kbd">cd ~/codigoadria-os && claude</span></td><td>Tu voz, tus prioridades, tus proyectos</td></tr>
+<tr><td>Un cliente concreto</td><td><span class="kbd">cd ~/codigoadria-os/clients/acme && claude</span></td><td>La voz, memoria y entregables de ese cliente</td></tr>
+</table></div>
+<p>Para dar de alta uno nuevo: <span class="kbd">/add-client</span>. <strong>No te crees a ti mismo como cliente</strong> salvo que haya una razón operativa muy clara: hacerlo duplica contexto y complica el día a día.</p>
 
 <!-- ============================================================ -->
 <h2 id="comandos">Comandos útiles (chuleta)</h2>
